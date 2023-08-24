@@ -16,7 +16,7 @@ The Holdfast Roleplay Microservice is a versatile and open-source solution desig
 - **Logging**: Maintain detailed logs to track events, actions, and incidents on your server.
 
 ## Getting Started
-If you're new to the Holdfast Roleplay Microservice, we recommend you start with the Installation Guide. This guide will walk you through the process of setting up the microservice in your game environment.
+If you're new to the Holdfast Roleplay Microservice, we recommend you start with the [Installation Guide](https://github.com/cmershon2/Holdfast-Roleplay-Microservice/wiki/Installation-Guide). This guide will walk you through the process of setting up the microservice in your game environment.
 
 ## Community and Contributions
 We're thrilled to have you join our community of developers and enthusiasts! If you have any questions, ideas, or feedback, don't hesitate to reach out on our [GitHub repository's Issues section](https://github.com/cmershon2/Holdfast-Roleplay-Microservice/issues). We encourage and value your contributions, whether it's bug reports, feature requests, or even code contributions.
