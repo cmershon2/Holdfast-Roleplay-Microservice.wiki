@@ -1,4 +1,4 @@
-# Installation Guide
+# Getting Started
 Welcome to the installation guide for the Holdfast Roleplay Microservice. This guide will walk you through the process of setting up the microservice in your Next.js 13 project using Prisma. Please ensure you have the following prerequisites before you begin:
 
 - Node.js (Recommended version: XX.X or higher)
