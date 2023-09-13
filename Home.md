@@ -1,4 +1,4 @@
-![Holdfast Roleplay Microservice Logo](https://raw.githubusercontent.com/cmershon2/Holdfast-Roleplay-Microservice/inital-api-development/public/Harlow%20Solid.png)
+![Holdfast Roleplay Microservice Logo](https://raw.githubusercontent.com/cmershon2/Holdfast-Roleplay-Microservice/main/public/Harlow%20Solid.png)
 
 # Welcome to the Holdfast Roleplay Microservice Documentation
 
